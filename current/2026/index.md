@@ -8,9 +8,11 @@ artist_size: 1
 season: "Performance Programme 2026"
 
 ---
-<span style='font-variant: small-caps'>→ [about](/current/2026/#about) · [what](/current/2026/#what) · [by](/current/2026/#by) · [people](/current/2026/#people) · [warnings](/current/2026/#warnings)</span>&ensp; <small>Updated&nbsp;20&nbsp;November&nbsp;2026</small>        
+<span style='font-variant: small-caps'>→ [about](/current/2026/#about) · [what](/current/2026/#what) · [by](/current/2026/#by) · [people](/current/2026/#people) · [warnings](/current/2026/#warnings)</span>&ensp; <small>Updated&nbsp;30&nbsp;November&nbsp;2026</small>        
             
-*Our Performance Programme 2026 has now concluded — the year saw [Victoria Melody](/current/2026/melody)'s testament to people power, [Turn](/current/2026-turn)'s whirlwind of dance, [Harry Clayton-Wright](/current/2026/clayton-wright)'s theatrical extravaganza, [n:u (melissandre varin)](/current/2026-worksahead/nu)'s performance-ritual, [Nathan Birkinshaw](/current/2026-worksahead/birkinshaw)'s exploration of contentment, [Haphazard](/current/2026-haphazard)'s all ages antics, [Emergency](/current/2026-emergency)'s day out for the curious, [Egan & Pinchbeck](/current/2026/eganpinchbeck)'s show about a song about a painter, and four further [Social Experiments](/socialexperiment)…*          
+*Our Performance Programme 2026 has now concluded — we're back in February 2027 with <a href="https://www.thelowry.com/whats-on/stacy-makishi-walking-each-other-home-4wb6" target="_blank">Stacy Makishi at Lowry</a> and our next [Social Experiment at Contact](/socialexperiment)*.         
+          
+*The year saw [Victoria Melody](/current/2026/melody)'s testament to people power, [Turn](/current/2026-turn)'s whirlwind of dance, [Harry Clayton-Wright](/current/2026/clayton-wright)'s theatrical extravaganza, [n:u (melissandre varin)](/current/2026-worksahead/nu)'s performance-ritual, [Nathan Birkinshaw](/current/2026-worksahead/birkinshaw)'s exploration of contentment, [Haphazard](/current/2026-haphazard)'s all ages antics, [Emergency](/current/2026-emergency)'s day out for the curious, [Egan & Pinchbeck](/current/2026/eganpinchbeck)'s show about a song about a painter, and four further [Social Experiments](/socialexperiment)…*          
           
 Read our latest <a href="http://wordofwarning.posthaven.com" target="_blank">Weekly Warning</a> signpost to discover more live and online performance in Manchester + beyond… Please also <a href="{{ site.mailer_signup_url }}" target="_blank">sign-up</a> to keep in touch.        
         
