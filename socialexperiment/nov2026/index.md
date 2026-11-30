@@ -5,11 +5,11 @@ rootpath: "../../../"
 
 # ABOUT THE SHOW - GENERIC
 artist: "Social Experiment" # the name of the artist or company
-show: "19 November 2026 Programme" # the name of the show
+show: "19 November 2026 Edition" # the name of the show
 artist_size: 1
 show_size: 4
 header_image: "header_socex.jpg"  
-season: "Social Experiment 19|11|2026, Programme"
+season: "Social Experiment 19|11|2026"
 
 # ABOUT THE SHOW - LAYOUT
 # artist_size: 1 # optional - size of artist name 1-5. Default is 1. Set longer names to lower values
@@ -17,7 +17,7 @@ season: "Social Experiment 19|11|2026, Programme"
 # header_image: "header.jpg" # optional custom background image, relative to current page
 
 ---
-<span style='font-variant: small-caps'>→ [artists](/socialexperiment/nov2026/#artists) · [programme](/socialexperiment/nov2026/#programme) · [entry](/socialexperiment/nov2026/#entry) · [access](/socialexperiment/nov2026/#access) · [credits](/socialexperiment/nov2026/#credits)</span>&ensp; <small>Updated&nbsp;16&nbsp;November&nbsp;2026</small>          
+<span style='font-variant: small-caps'>→ [artists](/socialexperiment/nov2026/#artists) · [programme](/socialexperiment/nov2026/#programme) · [entry](/socialexperiment/nov2026/#entry) · [access](/socialexperiment/nov2026/#access) · [credits](/socialexperiment/nov2026/#credits)</span>&ensp; <small>Updated&nbsp;30&nbsp;November&nbsp;2026</small>          
          
 *Presented by* Word of Warning + <a href="https://contactmcr.com/events/social-experiment" target="_blank">Contact</a> *on 19 November 2026*         
          
@@ -31,7 +31,7 @@ If you're an audience member looking for something a little bit different — th
 Chanje&nbsp;Kunda&nbsp;· Edy&nbsp;Hurst&nbsp;· Erick&nbsp;Santos&nbsp;· Katherine&nbsp;Lee&nbsp;· Nightingale&nbsp;&&nbsp;Sage&nbsp;· Peader&nbsp;Kirk&nbsp;· PHØBIA&nbsp;· Rachel&nbsp;Smith &ensp;<small>*Participating&nbsp;artists&nbsp;subject&nbsp;to&nbsp;change.*</small>         
          
 #### Programme        
-November's Edition, hosted by Peader Kirk, kicks off at 6pm and finishes *by* 9pm…         
+November 2026's Edition, hosted by Peader Kirk, kicks off at 6pm and finishes *by about* 9pm…         
 <hr>         
 **Nightingale & Sage** · *Vimto Moustaches*          
          
@@ -129,7 +129,7 @@ Content Warnings: some works involve interaction and/or participation; specific 
           
 Features: eight Live Art & contemporary performance works with varied content.         
          
-*NB* works occur on <a href="https://contactmcr.com/visit/access" target="_blank">Contact</a>'s step-free ground floor in space 0 & bar, and vary in format — they could be immersive, participatory, roaming, seated, standing, spoken word, visual, etc.         
+*NB* works occur on <a href="https://contactmcr.com/visit/access" target="_blank">Contact</a>'s step-free ground floor in the bar and space 0, and vary in format — they could be immersive, participatory, roaming, seated, standing, spoken word, visual, etc.         
          
 Queries: please contact <a href="https://contactmcr.com/visit/access" target="_blank">Contact</a> via <mailto:boxoffice@contactmcr.com>        
          
